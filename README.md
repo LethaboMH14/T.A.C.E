@@ -14,19 +14,19 @@
 
 > Synthetic data only: 36 learners, 3 mentors. No real learner records are used anywhere in this repository.
 
+**Judges:** start with [JUDGE-QUICKSTART.md](JUDGE-QUICKSTART.md) for demo links, setup and limitations.
+
 ## Live links
 
 | | |
 |---|---|
 | Learner portal (open on your phone) | https://lethabomh14.github.io/T.A.C.E/ |
 | Demo recording (Loom) | https://www.loom.com/share/64b892caa03446e0852f329a569231ce |
-| Coordinator Studio (live during the demo, sign-in required) | https://nova-depends-souls-palestinian.trycloudflare.com |
 | Source | https://github.com/LethaboMH14/T.A.C.E (branch `feat/mission-engine`) |
 | CI | [runtime workflow](https://github.com/LethaboMH14/T.A.C.E/actions/workflows/runtime.yml) |
 
-Mission Studio runs on the presenter's laptop (`npm run studio`). During the demo it is published through a Cloudflare tunnel with coordinator sign-in; that link works only while the laptop is on.
+Mission Studio runs locally; see the judge quick start for setup.
 
-**Demo coordinator sign-in (judges):** email `you@example.com`, password `Melsoft2026!`. This is a shared demo account on synthetic data only. Every run and delivery it makes is logged with the coordinator as approver. The password will be changed after judging.
 
 ## What it does
 
